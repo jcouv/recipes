@@ -2,6 +2,7 @@
 * [Gratin aux olives](gratin-aux-olives.md)
 * [Ratatouille](ratatouille.md)
 * [Gigot d'agneau](gigot-d-agneau.md)
+* [Poivrons ou tomates farcis](poivrons-farcis.md)
 
 # Salads
 * [Salade Niçoise](salade-nicoise.md)
